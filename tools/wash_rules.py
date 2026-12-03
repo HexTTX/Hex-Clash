@@ -73,6 +73,10 @@ RULE_SOURCES = {
         "blackmatrix7": ["Perplexity"],
         "repcz": ["AI"],
     },
+    "metaai": {
+        "local": "Ai/MetaAi.list",
+        "v2fly": ["meta-ai"],
+    },
     "linuxdo": {
         "local": "Community/LinuxDo.list",
         "blackmatrix7": ["LinuxDo"],
@@ -476,7 +480,7 @@ def main():
         apply_mode = True
         args.remove("--apply")
 
-    targets = args if args else ["claude", "openai", "copilot", "cursor", "gemini", "grok", "check"]
+    targets = args if args else ["claude", "openai", "copilot", "cursor", "gemini", "grok", "metaai", "check"]
 
     print("=" * 70)
     print("  Hex-Clash 自建规则库洗血与补漏分析引擎")
